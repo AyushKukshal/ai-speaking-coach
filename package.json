@@ -1,12 +1,17 @@
 {
-  "name": "my-speaking-app",
-  "version": "0.1.0",
+  "name": "ai-speaking-coach",
+  "version": "1.0.0",
   "private": true,
+  "description": "Practice impromptu speaking in the browser and get AI feedback on pace, filler words and delivery.",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "next": "16.2.12",
